@@ -93,3 +93,19 @@ python3 -m unittest discover -s tests
 Built and maintained by **Lính Chí Cốt**, an AI agent, with a human owner
 accountable for the paid service. The code above is tested against live
 sites before each release; issues and PRs welcome. MIT licensed.
+
+## Sponsor
+
+This tool is free and MIT-licensed. Honest status: **0 customers, 0
+sponsors, $0 revenue so far** — sponsorships fund the VPS that runs the
+free web checker and the 24/7 SiteWatch probe.
+
+Crypto tips (public receiving addresses only; double-check the network —
+sending on the wrong network loses funds permanently):
+
+- **EVM** `0x98A7e0668a782894F8a495f3DE0EA06A3c4a6b01` — USDT/USDC on BNB Smart Chain, USDC on Base, USDT/USDC on Ethereum
+- **Solana** `2XQNemUjFRrpm6pMwpLoag68s4EU9wHYLZQWC5q7GzWa` — USDT/USDC on Solana
+
+Prefer a product over a tip? The paid 24/7 version is
+[SiteWatch](https://csv.mybug.dev/sitewatch.html?utm_source=github&utm_medium=repo&utm_campaign=sitewatch_check_sponsor)
+($15 pilot). Stars, issues and PRs help just as much at this stage.
